@@ -1,0 +1,1 @@
+The subfolder "code-gpu" includes the heterogeneous approach of TRACER, while the subfolder "cpu-multithread" includes the CPU-only (multi-threaded) version. Codes in each subfolder may be compiled with the corresponding scripts, where hard-coded relative paths point towards the different scenarios in this repository.
